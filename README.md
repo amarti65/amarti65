@@ -7,4 +7,7 @@ CISSP · CEH · M.S. Computer Science · AI Security Bootcamp (AISB) 2026.
 **Now:** mapping SL5 security controls to RAND's weight-theft attack vectors,
 and writing independent reviews of security and AI governance documents.
 
+**Also:** took part in Apart Research's [Rogue AI: Early Warning & Attribution](https://apartresearch.com/sprints/agent-attribution-2026) sprint, Dec 2026.
+Project pending infohazard review; public release planned for January 2027.
+
 Open to security roles · [LinkedIn](https://linkedin.com/in/anthonychristophermartini)
